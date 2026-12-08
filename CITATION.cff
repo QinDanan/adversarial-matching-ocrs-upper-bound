@@ -1,0 +1,17 @@
+cff-version: "1.2.0"
+message: "Please cite the paper using the preferred citation below."
+title: "Breaking the (3 − √5)/2 Independence Benchmark for Adversarial-Order Matching Polytope OCRS"
+authors:
+  - family-names: Cao
+    given-names: Sen
+repository-code: "https://github.com/QinDanan/adversarial-matching-ocrs-upper-bound"
+preferred-citation:
+  type: unpublished
+  title: "Breaking the (3 − √5)/2 Independence Benchmark for Adversarial-Order Matching Polytope OCRS"
+  authors:
+    - family-names: Cao
+      given-names: Sen
+  year: 2026
+  version: 1.0.1
+  url: "https://zenodo.org/records/24969813"
+  doi: "10.5281/zenodo.24969813"
