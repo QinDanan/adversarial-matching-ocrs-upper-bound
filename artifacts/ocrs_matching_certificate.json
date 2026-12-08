@@ -1,0 +1,56 @@
+{
+  "parameters": {
+    "lambda": "4/5",
+    "gamma": "999999/1000000",
+    "dual_weights": [
+      10340,
+      23897,
+      24571,
+      4632,
+      25083,
+      25709,
+      23876,
+      27119,
+      27119,
+      4052,
+      580,
+      4492
+    ]
+  },
+  "finite_G120": {
+    "k": 120,
+    "n": 244,
+    "m_edges": 726,
+    "best_j": 120,
+    "c_UB_lower_directed": "0.381964643577475",
+    "c_UB_upper_directed": "0.381964643577476",
+    "exact_fraction_bit_lengths": [
+      6435,
+      6436
+    ],
+    "exact_integer_gap_positive": true
+  },
+  "finite_G200": {
+    "k": 200,
+    "n": 404,
+    "m_edges": 1206,
+    "best_j": 200,
+    "c_UB_lower_directed": "0.381823127069843",
+    "c_UB_upper_directed": "0.381823127069844",
+    "exact_fraction_bit_lengths": [
+      11616,
+      11617
+    ],
+    "exact_integer_gap_positive": true
+  },
+  "asymptotic_G_inf": {
+    "n_grid": 16384,
+    "argmax_bin": 9595,
+    "c_inf_upper_directed": "0.381653339545091",
+    "benchmark_lower_directed": "0.381966011250105"
+  },
+  "environment": {
+    "python_version": "3.11.2",
+    "mpmath_version": "1.3.0"
+  }
+}
